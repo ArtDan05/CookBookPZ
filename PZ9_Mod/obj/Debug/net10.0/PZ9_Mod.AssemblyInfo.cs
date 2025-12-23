@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PZ9_Mod")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+99b203204a1d0f627254494f1154e4b5ae3a87a8")]
 [assembly: System.Reflection.AssemblyProductAttribute("PZ9_Mod")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PZ9_Mod")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
